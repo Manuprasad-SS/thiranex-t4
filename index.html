@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Dashboard Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://kit.fontawesome.com/your-kit.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌤 Weather Dashboard</h1>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="cityInput"
+            placeholder="Enter City Name">
+
+        <button id="searchBtn">
+            Search
+        </button>
+
+    </div>
+
+    <div class="weather-card" id="weatherCard">
+
+        <div class="weather-icon">
+            ☀️
+        </div>
+
+        <h2 id="city">Search a City</h2>
+
+        <div class="weather-info">
+
+            <div class="info-box">
+                <h3>🌡 Temperature</h3>
+                <p id="temp">--</p>
+            </div>
+
+            <div class="info-box">
+                <h3>💧 Humidity</h3>
+                <p id="humidity">--</p>
+            </div>
+
+            <div class="info-box">
+                <h3>🌬 Wind</h3>
+                <p id="wind">--</p>
+            </div>
+
+            <div class="info-box">
+                <h3>☁ Condition</h3>
+                <p id="condition">--</p>
+            </div>
+
+        </div>
+
+        <p id="error"></p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
